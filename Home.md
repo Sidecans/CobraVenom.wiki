@@ -2,8 +2,7 @@ Welcome to the CobraVenom wiki here. All details about the documentation will be
 
 # Prerequisites
 * Python 3
-* Notepad++
-* 
+* Any Text Editor
 
 # Cobra 
 
